@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://relojwallapoper-a11y.github.io/tpv-tiendas-cuadros-bellas-artes-windows/sitemap.xml
